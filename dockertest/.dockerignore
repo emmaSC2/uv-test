@@ -1,0 +1,11 @@
+db.sqlite3
+
+*.pyc
+*.so
+*.egg
+*.whl
+
+.dockerignore
+.git
+.DS_Store
+.vscode
